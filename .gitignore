@@ -1,2 +1,19 @@
 
 Esercizio (1)/~$Costi di Trasporto.xlsx
+
+# Base (template)
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+.env
+.env.*
+!.env.example
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.log
